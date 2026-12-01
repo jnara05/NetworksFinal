@@ -29,10 +29,6 @@ TRANSPORT_LOSS=0 python3 canvas_host.py
 
 TRANSPORT_LOSS=0.1 python3 canvas_host.py
 
-
 TRANSPORT_LOSS=0 python3 canvas_client.py
+
 TRANSPORT_LOSS=0.1 python3 canvas_client.py
-
-ping 10.10.1.2
-
-TRANSPORT_DELAY=17.5 python3 burst_test.py
