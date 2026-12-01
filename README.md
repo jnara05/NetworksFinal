@@ -1,9 +1,15 @@
 # NetworksFinal
 
 #to find ip, use "hostname -I" on server, and paste last 3 numbers.
+
 #WASD is to move 
+
 #1-8 to pick a color 
+
 #space to place color block
+
+#Q to escape
+
 
 #Canvas_client.py goes into dev
 #canvas_host.py goes into server
